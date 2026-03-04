@@ -1,0 +1,18 @@
+# merge xresources
+xrdb -merge ~/.config/X11/Xresources
+
+# keyboard settings
+setxkbmap -layout eu
+setxkbmap -option caps:escape
+
+# set cursor
+xsetroot -cursor_name left_ptr
+
+# increase key repeat rate
+xset r rate 250 30
+
+# dbus
+dbus-update-activation-environment --systemd --all &
+
+# start wm
+exec bspwm
